@@ -1,0 +1,6 @@
+{
+  "name": "Ceerigaabo Municipal Government",
+  "description": "Official municipal government portal for Dawladda Hoose ee Degmada Ceerigaabo (Ceerigaabo Municipality, Somaliland) featuring public services, online applications, development projects, news, and administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
